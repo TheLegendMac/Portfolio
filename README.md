@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal portfolio of Markquel Taylor — Product Operations.
+Personal portfolio of Markquel Taylor, Product Lead.
 
 **Live site:** https://markqueltaylor.com
 
