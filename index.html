@@ -19,7 +19,8 @@
 <meta name="twitter:image" content="https://markqueltaylor.com/assets/images/og-image.jpg">
 <link rel="canonical" href="https://markqueltaylor.com/">
 <title>Markquel Taylor | Fintech Product Operations &amp; Product Development</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%23c1281b'/><text y='.9em' font-size='58' font-family='Georgia,serif' font-weight='bold' fill='white' x='50%' text-anchor='middle' dominant-baseline='middle' dy='.05em'>MT</text></svg>">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/jost-v20-92zatBhPNqw73oTd4jQmfxI.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/playfairdisplay-v40-nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgEM86xQ.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/playfairdisplay-v40-nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_qiTXtHA-X-uE0qEEw.woff2" crossorigin>
@@ -51,6 +52,10 @@ a{color:inherit}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .skip-link{position:fixed;top:-60px;left:16px;z-index:300;background:var(--ink);color:var(--white);padding:12px 20px;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;border-radius:2px;transition:top .2s}
 .skip-link:focus{top:16px}
+::selection{background:var(--red);color:var(--white)}
+.hero ::selection,.contact-right ::selection{background:var(--white);color:var(--red)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.hero :focus-visible,.contact-right :focus-visible,.testimonial-wrap :focus-visible,footer :focus-visible,nav:not(.scrolled) :focus-visible{outline-color:var(--white)}
 
 /* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;justify-content:space-between;align-items:center;padding:20px var(--pad-x);transition:background .35s,box-shadow .35s}
@@ -112,8 +117,10 @@ nav.scrolled .nav-burger span{background:var(--ink)}
 /* PROJECTS */
 .projects{background:var(--white);border-top:1px solid var(--line)}
 .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--line)}
-.proj-card{background:var(--white);display:flex;flex-direction:column;transition:background .3s;height:100%;min-width:0}
-.proj-card:hover{background:var(--red-dim)}
+.proj-card{background:var(--white);display:flex;flex-direction:column;height:100%;min-width:0;position:relative}
+.proj-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .4s ease;z-index:3;pointer-events:none}
+.proj-img>:not(.proj-badge){transition:transform .6s ease}
+@media(hover:hover){.proj-card:hover::before{transform:scaleX(1)}.proj-card:hover .proj-img>:not(.proj-badge){transform:scale(1.04)}}
 .proj-img{position:relative;overflow:hidden;flex-shrink:0;height:220px;}
 .proj-finny{background:#050a0a;display:flex;align-items:center;justify-content:center;font-size:clamp(40px,6vw,64px)}
 .proj-trading{background:#0b0e14}
@@ -221,7 +228,7 @@ nav.scrolled .nav-burger span{background:var(--ink)}
 .role-note{font-size:13px;color:var(--gray);margin-top:6px;font-style:italic}
 .role-bullets{list-style:none;display:flex;flex-direction:column;gap:12px}
 .role-bullets li{font-size:14px;font-weight:400;line-height:1.85;color:var(--gray);padding-left:20px;position:relative}
-.role-bullets li::before{content:'--';position:absolute;left:0;color:var(--red)}
+.role-bullets li::before{content:'';position:absolute;left:0;top:.92em;width:10px;height:1px;background:var(--red)}
 .role-bullets strong{color:var(--ink);font-weight:500}
 
 /* CONTACT */
@@ -323,17 +330,16 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
   .hero{min-height:auto;page-break-after:always}.reveal{opacity:1!important;transform:none!important}
 }
 
-/* CERT TICKER */
-.cert-section{background:var(--ink);padding:clamp(40px,6vw,64px) 0;border-top:1px solid #1e1e1e;overflow:hidden}
-.cert-label{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gray-inv);margin-bottom:28px;padding:0 var(--pad-x)}
-.cert-ticker-wrap{overflow:hidden}
-.cert-ticker{display:flex;width:max-content;animation:tickerScroll 36s linear infinite}
-.cert-ticker:hover{animation-play-state:paused}
-.cert-item{display:flex;align-items:center;gap:14px;padding:16px clamp(24px,4vw,48px);border-right:1px solid #1e1e1e;white-space:nowrap}
+/* CERTIFICATIONS */
+.cert-section{background:var(--ink);padding:clamp(48px,6vw,72px) var(--pad-x);border-top:1px solid #1e1e1e}
+.cert-label{font-size:10px;font-weight:400;letter-spacing:4px;text-transform:uppercase;color:var(--gray-inv);margin-bottom:28px}
+.cert-grid{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#1e1e1e;border:1px solid #1e1e1e}
+.cert-item{background:var(--ink);padding:22px 24px;display:flex;flex-direction:column;gap:8px}
 .cert-item-year{font-size:10px;letter-spacing:2px;color:var(--red-on-dark)}
-.cert-item-name{font-family:'Playfair Display',serif;font-size:15px;font-weight:400;color:rgba(255,255,255,.6)}
+.cert-item-name{font-family:'Playfair Display',serif;font-size:15px;font-weight:400;line-height:1.35;color:rgba(255,255,255,.82)}
 .cert-item-org{font-size:10px;letter-spacing:1.5px;color:var(--gray-inv);text-transform:uppercase}
-@keyframes tickerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:900px){.cert-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.cert-item{padding:18px 16px}.cert-item-name{font-size:14px}}
 
 /* REDUCED MOTION */
 @media (prefers-reduced-motion:reduce){
@@ -341,7 +347,6 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .hero-badge,.hero-name,.hero-role,.hero-headline,.hero-proof,.hero-actions,.hero-right{opacity:1;animation:none}
   .reveal{opacity:1;transform:none}
-  .cert-ticker{animation:none}
 }
 </style>
 </head>
@@ -414,12 +419,8 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
 
     <!-- TRAPPER'S EDGE -->
     <div class="proj-card reveal">
-      <div class="proj-img proj-trading" style="background:linear-gradient(135deg,#080c14,#0d1525);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;position:relative;">
-        <svg viewBox="0 0 100 82" width="96" height="79" xmlns="http://www.w3.org/2000/svg" aria-label="Trapper's Edge logo">
-          <polyline points="8,70 50,16 92,70" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <polyline points="24,70 50,34 76,70" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        <div style="font-size:17px;font-weight:300;letter-spacing:0.5px;font-family:'Jost',sans-serif;background:linear-gradient(90deg,#64B8FF 0%,#B06FE8 50%,#F0607A 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Trapper&#x2019;s Edge</div>
+      <div class="proj-img proj-trading">
+        <img src="assets/images/trappers-edge.webp" alt="Trapper&#x2019;s Edge promo showing a discipline score of 84 and $200 risk per trade" width="960" height="541" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block;">
         <div class="proj-badge">Live &middot; Free + Pro</div>
       </div>
       <div class="proj-body">
@@ -428,6 +429,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
         <p class="proj-desc">Trapper&#x2019;s Edge is a launched PWA with Free and Pro subscription tiers. Traders use the app to plan before they buy. The app pairs a <strong>trading journal and risk-sizing tool</strong> with guided swing and intraday trade flows, market-regime gates, user-defined rules, Edge Intelligence analytics, and optional sync and import.</p>
         <div class="proj-links">
           <a href="https://trappersedge.com" target="_blank" rel="noopener noreferrer" class="proj-link">Launch Live App<svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></a>
+          <a href="https://www.youtube.com/watch?v=4672tnjfyxA" target="_blank" rel="noopener noreferrer" class="proj-link">Watch Preview<svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></a>
         </div>
         <div class="proj-accordion">
           <button class="proj-accordion-toggle" aria-expanded="false">
@@ -504,7 +506,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
               </div>
               <div class="acc-section">
                 <div class="acc-label">Outcome</div>
-                <div class="acc-outcome"><strong>1st Place, inaugural Frog Tank.</strong> We beat 17 other teams across two rounds of judging, and presented the concept to senior leadership. The result recognized our research, MVP scoping, and team execution.</div>
+                <div class="acc-outcome"><strong>1st Place, inaugural Frog Tank.</strong> We beat 17 other teams across two rounds of judging, and presented the concept to senior leadership. The result recognized our research, MVP scoping, and team execution. Fidelity later approved an internal pilot, run by another team. I joined some of the pilot planning discussions.</div>
               </div>
             </div>
           </div>
@@ -515,20 +517,19 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
     <!-- STROBE LIGHT FOR WATCH -->
     <div class="proj-card reveal d2">
       <div class="proj-img proj-mac" style="background:linear-gradient(135deg,#080c14,#0d1525);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;position:relative;">
-        <svg viewBox="0 0 100 100" width="72" height="72" xmlns="http://www.w3.org/2000/svg" aria-label="Mac Real Studios logo">
-          <polyline points="27,28 18,50 27,72" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <polyline points="73,28 82,50 73,72" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <polyline points="33,70 33,30 50,52 67,30 67,70" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <polygon points="50,57 56,63 50,69 44,63" fill="#22D4F4"/>
-        </svg>
+        <img src="assets/images/safety-strobe-icon.webp" alt="Safety Strobe app icon" width="132" height="132" loading="lazy" style="width:132px;height:132px;margin:-18px 0 -22px;">
         <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.55);font-family:'Jost',sans-serif;">MAC REAL <span style="color:#22D4F4;">STUDIOS</span></div>
         <div class="proj-badge">Product Lead &middot; Apr 2026 &ndash; Present</div>
       </div>
       <div class="proj-body">
-        <div class="proj-sub">Consumer Wear OS &middot; Mac Real Studios &middot; Live on Google Play</div>
+        <div class="proj-sub">Wear OS + Android &middot; Mac Real Studios &middot; Live on Google Play</div>
         <div class="proj-title">Safety Strobe: Wear OS Light</div>
-        <p class="proj-desc">I shipped this Wear OS safety utility solo under my studio, Mac Real Studios, from spotting the gap to Google Play distribution. The app keeps night runners, walkers, and anyone out in low light visible without pulling out a phone.</p>
-        <a href="https://macrealstudios.com/" target="_blank" rel="noopener noreferrer" class="proj-link">Visit Studio <svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></a>
+        <p class="proj-desc">I shipped this Wear OS safety utility solo under my studio, Mac Real Studios, from spotting the gap to Google Play distribution. The app keeps night runners, walkers, and anyone out in low light visible without pulling out a phone. The studio also publishes two Wear OS watch faces, Glance Dial and Midnight Skies.</p>
+        <div class="proj-links">
+          <a href="https://play.google.com/store/apps/details?id=com.mactaylor.strobelight" target="_blank" rel="noopener noreferrer" class="proj-link">Get on Google Play<svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></a>
+          <a href="https://www.youtube.com/watch?v=touLcqtQQFA" target="_blank" rel="noopener noreferrer" class="proj-link">Watch Preview<svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></a>
+          <a href="https://macrealstudios.com/" target="_blank" rel="noopener noreferrer" class="proj-link">Visit Studio<svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></a>
+        </div>
         <div class="proj-accordion">
           <button class="proj-accordion-toggle" aria-expanded="false">
             Read Case Study
@@ -542,15 +543,23 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
               </div>
               <div class="acc-section">
                 <div class="acc-label">Key Product Decision</div>
-                <p class="acc-text">I evaluated interaction options and chose <strong>one-tap activation</strong> over a menu. Users are moving, so the app needs to work with zero attention. I cut color modes, SOS patterns, and sync to protect one-tap use. Each extra step adds a point of failure for the person relying on the light. Simplicity is the product.</p>
+                <p class="acc-text">For the first release, I chose <strong>one-tap activation</strong> over a menu. Users are moving, so the app needs to work with zero attention. I held back extra light modes, colors, and phone sync to protect one-tap use. Each extra step adds a point of failure for the person relying on the light.</p>
+              </div>
+              <div class="acc-section">
+                <div class="acc-label">Iteration After Launch</div>
+                <p class="acc-text">After launch, I expanded the app. I added <strong>three light modes</strong> (Strobe, Steady, and Breathing), four colors, a phone remote, and dual-device sync. Runners now light up the watch and phone together. I also added a Safety Tile, a flashlight complication, and one-handed controls across supported Wear OS models.</p>
+              </div>
+              <div class="acc-section">
+                <div class="acc-label">Analytics &amp; Quality</div>
+                <p class="acc-text">I track installs, daily and monthly active users, retention, and crashes. Crash data showed failures on certain connected phone models. I shipped a fix and verified a <strong>0% crash rate</strong> on the affected devices.</p>
               </div>
               <div class="acc-section">
                 <div class="acc-label">Studio Principles</div>
-                <p class="acc-text">I build every Mac Real Studios app against four rules. <strong>Focused over bloated:</strong> ship only what the problem needs. <strong>Structure over noise:</strong> clear beats busy. <strong>Craft over shortcuts:</strong> get the details right. <strong>Usefulness over image:</strong> solve a real problem or don&#x2019;t ship.</p>
+                <p class="acc-text">I build every Mac Real Studios app against four rules. <strong>Quality over category:</strong> every project needs a real use case. <strong>Purpose over noise:</strong> less friction, fewer distractions. <strong>Craft over shortcuts:</strong> get the details right. <strong>Trust over spectacle:</strong> help people act with more confidence.</p>
               </div>
               <div class="acc-section">
                 <div class="acc-label">Outcome</div>
-                <div class="acc-outcome"><strong>Live on Google Play</strong>, shipped solo under Mac Real Studios from first idea through distribution. The app does one job with no friction. I manage updates, and user feedback sets the priorities. More studio utilities follow the same playbook: find a real gap, build the simplest fix, ship, and let usage data set the next step.</div>
+                <div class="acc-outcome"><strong>Live on Google Play</strong>, shipped solo under Mac Real Studios from first idea through distribution. I manage updates, and user feedback and crash data set the priorities. More studio products follow the same playbook: find a real gap, build the simplest fix, ship, and let usage data set the next step.</div>
               </div>
             </div>
           </div>
@@ -654,7 +663,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
       <ul class="role-bullets">
         <li>Volunteered to lead a team to <strong>1st place out of 18 teams</strong> in Fidelity&#x2019;s innovation challenge with a gamified financial-literacy concept to help young people learn about money. Ran discovery, competitive analysis, and MVP scoping (10 concepts cut to 3), presented to senior leadership across two rounds.</li>
         <li>Identified recurring customer pain points across <strong>trading, investment, and retirement platforms</strong>. Documented software defects, usability issues, and customer feedback in Salesforce and Jira to support product and engineering investigations.</li>
-        <li>Executed complex options, margin, IPO, and short-sale trades at <strong>100% accuracy</strong> during summer 2025, earning Fidelity&#x2019;s <strong>Trade Accuracy Award</strong>.</li>
+        <li>Executed complex options, margin, IPO, and equity transactions with <strong>100% trade accuracy</strong>, earning Fidelity&#x2019;s <strong>Trade Accuracy Award</strong>.</li>
         <li>Supported account servicing, retirement-plan education, wires, ACH transactions, and compliance-sensitive workflows.</li>
       </ul>
     </div>
@@ -685,39 +694,19 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
 </section>
 
 <!-- CERT TICKER -->
-<div class="cert-section" role="region" aria-label="Education &amp; Certifications">
-  <div class="cert-label">Education &amp; Certifications</div>
-  <ul class="sr-only">
-    <li>Google Business Intelligence Specialization, Coursera / Google, March 2026</li>
-    <li>Google AI Professional Specialization, Coursera / Google, March 2026</li>
-    <li>Google Prompting Essentials, Coursera / Google, February 2026</li>
-    <li>Jira Fundamentals, Atlassian, January 2026</li>
-    <li>IBM Product Management Professional Certificate, Coursera / IBM, December 2025</li>
-    <li>AI for Work and Life, University of North Florida, November 2025</li>
-    <li>FINRA SIE, Series 7 and Series 63 examinations, September 2022</li>
-    <li>Android Development Nanodegree, Udacity, October 2018</li>
+<section class="cert-section" aria-labelledby="cert-label">
+  <h2 class="cert-label reveal" id="cert-label">Education &amp; Certifications</h2>
+  <ul class="cert-grid reveal d1">
+    <li class="cert-item"><span class="cert-item-year">Mar 2026</span><span class="cert-item-name">Google Business Intelligence Specialization</span><span class="cert-item-org">Coursera &middot; Google</span></li>
+    <li class="cert-item"><span class="cert-item-year">Mar 2026</span><span class="cert-item-name">Google AI Professional Specialization</span><span class="cert-item-org">Coursera &middot; Google</span></li>
+    <li class="cert-item"><span class="cert-item-year">Feb 2026</span><span class="cert-item-name">Google Prompting Essentials</span><span class="cert-item-org">Coursera &middot; Google</span></li>
+    <li class="cert-item"><span class="cert-item-year">Jan 2026</span><span class="cert-item-name">Jira Fundamentals</span><span class="cert-item-org">Atlassian</span></li>
+    <li class="cert-item"><span class="cert-item-year">Dec 2025</span><span class="cert-item-name">IBM Product Management Professional Certificate</span><span class="cert-item-org">Coursera &middot; IBM</span></li>
+    <li class="cert-item"><span class="cert-item-year">Nov 2025</span><span class="cert-item-name">AI for Work and Life</span><span class="cert-item-org">University of North Florida</span></li>
+    <li class="cert-item"><span class="cert-item-year">Sep 2022</span><span class="cert-item-name">SIE &middot; Series 7 &middot; Series 63</span><span class="cert-item-org">FINRA</span></li>
+    <li class="cert-item"><span class="cert-item-year">Oct 2018</span><span class="cert-item-name">Android Development Nanodegree</span><span class="cert-item-org">Udacity</span></li>
   </ul>
-  <div class="cert-ticker-wrap" aria-hidden="true">
-    <div class="cert-ticker">
-      <div class="cert-item"><span class="cert-item-year">Mar 2026</span><span class="cert-item-name">Google Business Intelligence Specialization</span><span class="cert-item-org">Coursera &middot; Google</span></div>
-      <div class="cert-item"><span class="cert-item-year">Mar 2026</span><span class="cert-item-name">Google AI Professional Specialization</span><span class="cert-item-org">Coursera &middot; Google</span></div>
-      <div class="cert-item"><span class="cert-item-year">Feb 2026</span><span class="cert-item-name">Google Prompting Essentials</span><span class="cert-item-org">Coursera &middot; Google</span></div>
-      <div class="cert-item"><span class="cert-item-year">Jan 2026</span><span class="cert-item-name">Jira Fundamentals</span><span class="cert-item-org">Atlassian</span></div>
-      <div class="cert-item"><span class="cert-item-year">Dec 2025</span><span class="cert-item-name">IBM Product Management Professional Certificate</span><span class="cert-item-org">Coursera &middot; IBM</span></div>
-      <div class="cert-item"><span class="cert-item-year">Nov 2025</span><span class="cert-item-name">AI for Work and Life</span><span class="cert-item-org">University of North Florida</span></div>
-      <div class="cert-item"><span class="cert-item-year">Sep 2022</span><span class="cert-item-name">SIE &middot; Series 7 &middot; Series 63</span><span class="cert-item-org">FINRA</span></div>
-      <div class="cert-item"><span class="cert-item-year">Oct 2018</span><span class="cert-item-name">Android Development Nanodegree</span><span class="cert-item-org">Udacity</span></div>
-      <div class="cert-item"><span class="cert-item-year">Mar 2026</span><span class="cert-item-name">Google Business Intelligence Specialization</span><span class="cert-item-org">Coursera &middot; Google</span></div>
-      <div class="cert-item"><span class="cert-item-year">Mar 2026</span><span class="cert-item-name">Google AI Professional Specialization</span><span class="cert-item-org">Coursera &middot; Google</span></div>
-      <div class="cert-item"><span class="cert-item-year">Feb 2026</span><span class="cert-item-name">Google Prompting Essentials</span><span class="cert-item-org">Coursera &middot; Google</span></div>
-      <div class="cert-item"><span class="cert-item-year">Jan 2026</span><span class="cert-item-name">Jira Fundamentals</span><span class="cert-item-org">Atlassian</span></div>
-      <div class="cert-item"><span class="cert-item-year">Dec 2025</span><span class="cert-item-name">IBM Product Management Professional Certificate</span><span class="cert-item-org">Coursera &middot; IBM</span></div>
-      <div class="cert-item"><span class="cert-item-year">Nov 2025</span><span class="cert-item-name">AI for Work and Life</span><span class="cert-item-org">University of North Florida</span></div>
-      <div class="cert-item"><span class="cert-item-year">Sep 2022</span><span class="cert-item-name">SIE &middot; Series 7 &middot; Series 63</span><span class="cert-item-org">FINRA</span></div>
-      <div class="cert-item"><span class="cert-item-year">Oct 2018</span><span class="cert-item-name">Android Development Nanodegree</span><span class="cert-item-org">Udacity</span></div>
-    </div>
-  </div>
-</div>
+</section>
 
 <!-- CONTACT -->
 <section class="contact" id="contact">
