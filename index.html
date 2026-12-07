@@ -27,7 +27,7 @@
 <link rel="preload" as="image" href="assets/images/profile.webp" fetchpriority="high">
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Markquel Taylor","url":"https://markqueltaylor.com","image":"https://markqueltaylor.com/assets/images/og-image.jpg","jobTitle":"Product Lead, Mac Real Studios","address":{"@type":"PostalAddress","addressLocality":"Jacksonville","addressRegion":"FL","addressCountry":"US"},"sameAs":["https://www.linkedin.com/in/markqueltaylor"],"worksFor":{"@type":"Organization","name":"Mac Real Studios"},"knowsAbout":["Product Management","FinTech","Trading Platforms","AI-Augmented Product Management"]}
+{"@context":"https://schema.org","@type":"Person","name":"Markquel Taylor","url":"https://markqueltaylor.com","image":"https://markqueltaylor.com/assets/images/og-image.jpg","jobTitle":"Product Lead, Mac Real Studios","address":{"@type":"PostalAddress","addressLocality":"Jacksonville","addressRegion":"FL","addressCountry":"US"},"sameAs":["https://www.linkedin.com/in/markqueltaylor"],"worksFor":{"@type":"Organization","name":"Mac Real Studios"},"knowsAbout":["Product Management","Fintech","Trading Platforms","AI-Assisted Product Development"]}
 </script>
 <style>
 /* Self-hosted fonts (Google Fonts latin/latin-ext subsets) */
@@ -72,6 +72,10 @@ nav.scrolled .nav-links a:hover{color:var(--red)}
 .nav-burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;z-index:201;background:none;border:none}
 .nav-burger span{display:block;width:24px;height:2px;background:rgba(255,255,255,.9);border-radius:2px;transition:background .35s,transform .3s,opacity .3s}
 nav.scrolled .nav-burger span{background:var(--ink)}
+.nav-burger.open span{background:var(--ink)}
+nav:has(.nav-burger.open) .nav-logo{color:var(--ink)}
+nav:has(.nav-burger.open) .nav-logo em{color:var(--red)}
+nav:has(.nav-burger.open) :focus-visible{outline-color:var(--red)}
 .nav-burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .nav-burger.open span:nth-child(2){opacity:0}
 .nav-burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
@@ -581,7 +585,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
               </div>
               <div class="acc-section">
                 <div class="acc-label">Outcome</div>
-                <div class="acc-outcome"><strong>Live on Google Play.</strong> I maintain the app, and user feedback and crash data set the priority for each update. The studio&#x2019;s other apps follow the same playbook: find a real gap, build the simplest fix, ship, and let usage data set the next step.</div>
+                <div class="acc-outcome"><strong>Live on Google Play.</strong> I maintain the app, and user feedback and crash data set the priority for each update. The studio&#x2019;s other apps follow the same steps: find a real gap, build the simplest fix, ship, and let usage data set the next step.</div>
               </div>
             </div>
           </div>
