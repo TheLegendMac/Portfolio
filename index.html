@@ -6,7 +6,7 @@
 <meta name="description" content="Markquel Taylor, Product Lead. Nine years in brokerage operations, payments technology, and technical support. Now I turn customer problems into working products.">
 <meta name="theme-color" content="#c1281b">
 <meta property="og:title" content="Markquel Taylor | From support to shipped product · Product Lead">
-<meta property="og:description" content="Nine years at Fidelity and Global Payments taught me where products fail. Now I turn customer problems into working products. FINRA SIE, Series 7 & 63 · Frog Tank 1st Place.">
+<meta property="og:description" content="Nine years at Fidelity and Global Payments taught me where products fail. Now I turn customer problems into working products. Passed FINRA SIE, Series 7 & 63 · Frog Tank 1st Place.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://markqueltaylor.com">
 <meta property="og:image" content="https://markqueltaylor.com/assets/images/og-image.jpg">
@@ -15,7 +15,7 @@
 <meta property="og:image:alt" content="Markquel Taylor, Product Lead">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Markquel Taylor | From support to shipped product · Product Lead">
-<meta name="twitter:description" content="Nine years at Fidelity and Global Payments taught me where products fail. Now I turn customer problems into working products. FINRA SIE, Series 7 & 63 · Frog Tank 1st Place.">
+<meta name="twitter:description" content="Nine years at Fidelity and Global Payments taught me where products fail. Now I turn customer problems into working products. Passed FINRA SIE, Series 7 & 63 · Frog Tank 1st Place.">
 <meta name="twitter:image" content="https://markqueltaylor.com/assets/images/og-image.jpg">
 <link rel="canonical" href="https://markqueltaylor.com/">
 <title>Markquel Taylor | Fintech Product Operations &amp; Product Development</title>
@@ -131,6 +131,17 @@ nav.scrolled .nav-burger span{background:var(--ink)}
 .proj-title{font-family:'Playfair Display',serif;font-size:clamp(16px,2vw,20px);font-weight:400;margin-bottom:10px}
 .proj-desc{font-size:clamp(12px,1.3vw,14px);font-weight:400;line-height:1.75;color:var(--gray);flex:1;margin-bottom:20px}
 .proj-desc strong{color:var(--ink);font-weight:500}
+.studio-lineup{display:flex;align-items:center;justify-content:center}
+.lineup-face{width:56px;height:56px;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.14),0 8px 20px rgba(0,0,0,.45)}
+.studio-also{margin:-4px 0 20px}
+.studio-also-label{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--gray);margin-bottom:10px}
+.studio-apps{list-style:none;display:flex;flex-wrap:wrap;gap:10px 18px}
+.studio-app{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-size:13px;font-weight:400;transition:color .2s}
+.studio-app img{width:28px;height:28px;border-radius:50%;box-shadow:0 0 0 1px var(--line)}
+.studio-app-type{display:block;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gray);margin-top:2px}
+.studio-app svg{color:var(--gray);transition:color .2s,transform .2s}
+.studio-app:hover{color:var(--red)}
+.studio-app:hover svg{color:var(--red);transform:translate(2px,-2px)}
 
 /* ACCORDION */
 .proj-accordion{border-top:1px solid var(--line);overflow:hidden}
@@ -333,12 +344,12 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
 /* CERTIFICATIONS */
 .cert-section{background:var(--ink);padding:clamp(48px,6vw,72px) var(--pad-x);border-top:1px solid #1e1e1e}
 .cert-label{font-size:10px;font-weight:400;letter-spacing:4px;text-transform:uppercase;color:var(--gray-inv);margin-bottom:28px}
-.cert-grid{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#1e1e1e;border:1px solid #1e1e1e}
+.cert-grid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#1e1e1e;border:1px solid #1e1e1e}
 .cert-item{background:var(--ink);padding:22px 24px;display:flex;flex-direction:column;gap:8px}
 .cert-item-year{font-size:10px;letter-spacing:2px;color:var(--red-on-dark)}
 .cert-item-name{font-family:'Playfair Display',serif;font-size:15px;font-weight:400;line-height:1.35;color:rgba(255,255,255,.82)}
 .cert-item-org{font-size:10px;letter-spacing:1.5px;color:var(--gray-inv);text-transform:uppercase}
-@media(max-width:900px){.cert-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:900px){.cert-grid{grid-template-columns:repeat(2,1fr)}.cert-item:last-child:nth-child(odd){grid-column:1/-1}}
 @media(max-width:480px){.cert-item{padding:18px 16px}.cert-item-name{font-size:14px}}
 
 /* REDUCED MOTION */
@@ -382,7 +393,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
 <!-- HERO -->
 <section class="hero" aria-label="Introduction">
   <div class="hero-left">
-    <div class="hero-badge"><span class="live-dot" aria-hidden="true"></span>Open to Associate Product Manager &amp; Product Operations Roles</div>
+    <div class="hero-badge"><span class="live-dot" aria-hidden="true"></span>Open to Product Operations &amp; Associate Product Manager Roles</div>
     <h1 class="hero-name">Markquel Taylor</h1>
     <p class="hero-role">From support to shipped product &middot; Product Lead</p>
     <p class="hero-headline">Nine years across brokerage operations, payments technology, and technical support taught me where products fail. Now I turn customer problems into working products.</p>
@@ -426,7 +437,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
       <div class="proj-body">
         <div class="proj-sub">Trading Journal &amp; Risk-Sizing Tool &middot; Solo Build</div>
         <div class="proj-title">Trapper&#x2019;s Edge</div>
-        <p class="proj-desc">Trapper&#x2019;s Edge is a launched PWA with Free and Pro subscription tiers. Traders use the app to plan before they buy. The app pairs a <strong>trading journal and risk-sizing tool</strong> with guided swing and intraday trade flows, market-regime gates, user-defined rules, Edge Intelligence analytics, and optional sync and import.</p>
+        <p class="proj-desc">I built and launched Trapper&#x2019;s Edge, a <strong>trading journal and risk-sizing app</strong> with Free and Pro tiers. Traders set their plan, rules, and position size before they place a trade. Pre-trade gates block any trade breaking the trader&#x2019;s own rules.</p>
         <div class="proj-links">
           <a href="https://trappersedge.com" target="_blank" rel="noopener noreferrer" class="proj-link">Launch Live App<svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></a>
           <a href="https://www.youtube.com/watch?v=4672tnjfyxA" target="_blank" rel="noopener noreferrer" class="proj-link">Watch Preview<svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></a>
@@ -440,12 +451,12 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
             <div class="proj-accordion-inner">
               <div class="acc-section">
                 <div class="acc-label">The Problem</div>
-                <p class="acc-text">Through personal trading experience, professional exposure to retail trading workflows, and independent research, I identified three recurring challenges: <strong>emotional decision-making</strong>, <strong>inconsistent risk management</strong>, and <strong>limited pre-trade planning</strong>. I built Trapper&#x2019;s Edge to address these challenges through structured trade evaluation, position-sizing tools, and user-defined risk controls.</p>
+                <p class="acc-text">Retail traders repeat three mistakes: <strong>emotional decisions</strong>, <strong>inconsistent risk</strong>, and <strong>little planning before the trade</strong>. I saw these patterns in my own trading and in client workflows at Fidelity. I built Trapper&#x2019;s Edge to put the trader&#x2019;s own rules in front of every order.</p>
               </div>
               <div class="acc-section">
                 <div class="acc-label">Product Decisions &amp; Scope</div>
                 <p class="acc-text">I scoped Trapper&#x2019;s Edge as a <strong>planning, sizing, and journaling tool</strong>. I ruled out scanning and investment advice. The app has one job: make the trader commit to the plan, the rules, and the risk math before placing the trade.</p>
-                <p class="acc-text" style="margin-top:12px;">The core feature is a <strong>Market Regime engine</strong> with Aggressive, Cautious, and Defensive settings. The engine gates trade direction and adjusts position size. With the user&#x2019;s own Alpha Vantage key, the engine suggests a regime from SPY data. The trader still applies each change by hand.</p>
+                <p class="acc-text" style="margin-top:12px;">The core feature is a <strong>Market Regime engine</strong> with Aggressive, Cautious, and Defensive settings. The engine gates trade direction and adjusts position size. With the trader&#x2019;s own Alpha Vantage key, the engine suggests a regime from SPY data. The trader still applies each change by hand.</p>
                 <p class="acc-text" style="margin-top:12px;">The trade flow is <strong>mode-specific</strong>. Swing and intraday traders follow separate guided workflows with risk rails, gates, position math, setup context, and review steps. Swing trades generate a copy-ready OCO ticket. Traders verify and place every entry in their broker by hand.</p>
               </div>
               <div class="acc-section">
@@ -461,11 +472,11 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
               </div>
               <div class="acc-section">
                 <div class="acc-label">Product Evolution &amp; Technical Execution</div>
-                <p class="acc-text">The Trading Alpha prototype (Nov–Dec 2025) informed the later Trapper&#x2019;s Edge platform. I documented feature behavior, edge cases, and acceptance criteria before implementation, then tested releases. Built with <strong>vanilla JavaScript and Vite</strong>, with optional Supabase sync.</p>
+                <p class="acc-text">The Trading Alpha prototype (Nov–Dec 2025) informed the later Trapper&#x2019;s Edge platform. I documented feature behavior, edge cases, and acceptance criteria before implementation, then tested releases. I built the app in <strong>vanilla JavaScript and Vite</strong> with AI-assisted development tools and optional Supabase sync.</p>
               </div>
               <div class="acc-section">
                 <div class="acc-label">Current Status</div>
-                <div class="acc-outcome"><strong>Live with Free and Pro tiers</strong> at trappersedge.com. The installable PWA covers journaling, risk sizing, planning rules, guided trade flows, and Edge Intelligence analytics. Next up: advanced analytics, AI review quality, import and sync workflows, and Pro brokerage features. I validate each one against user feedback before the build.</div>
+                <div class="acc-outcome"><strong>Live with Free and Pro tiers</strong> at trappersedge.com. Next on the roadmap: deeper analytics and better AI trade reviews.</div>
               </div>
             </div>
           </div>
@@ -484,7 +495,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
       <div class="proj-body">
         <div class="proj-sub">Product Strategy &amp; Execution &middot; Fidelity Investments &middot; Jul &ndash; Dec 2024</div>
         <div class="proj-title">Finny &amp; Flo</div>
-        <p class="proj-desc">I led a four-person team through Fidelity&#x2019;s internal Shark Tank-style challenge: <strong>18 teams, two rounds, one winner.</strong> I led product discovery, competitive research, concept development, MVP prioritization, journey mapping, and executive presentations for a gamified financial-literacy concept.</p>
+        <p class="proj-desc">I led a four-person team through Fidelity&#x2019;s internal Shark Tank-style challenge: <strong>18 teams, two rounds, one winner.</strong> I ran discovery, competitive research, and MVP scoping for a gamified financial-literacy concept, then pitched the concept to executives.</p>
         <div class="proj-accordion">
           <button class="proj-accordion-toggle" aria-expanded="false">
             Read Case Study
@@ -498,7 +509,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
               </div>
               <div class="acc-section">
                 <div class="acc-label">My Approach</div>
-                <p class="acc-text">I started with competitive research across EdTech and FinTech onboarding flows. The team learned what others had tried and why most attempts failed. Next, I ran a brainstorm for <strong>Finny &amp; Flo</strong>, our gamified literacy concept for the <strong>Frog Tank challenge</strong>, and we generated ten feature ideas. I evaluated each idea against two questions. Does the feature help a middle schooler? Does the feature address the core problem? We cut every idea failing either test. Three made the MVP, and we defended each one in the pitch.</p>
+                <p class="acc-text">I started with competitive research across EdTech and FinTech onboarding flows. The team learned what others had tried and why most attempts failed. Next, I ran a brainstorm for <strong>Finny &amp; Flo</strong>, our gamified literacy concept for the <strong>Frog Tank challenge</strong>, and we generated ten concepts. I evaluated each concept against two questions. Does the concept help a middle schooler? Does the concept address the core problem? We cut every concept failing either test. Three made the MVP, and we defended each one in the pitch.</p>
               </div>
               <div class="acc-section">
                 <div class="acc-label">Key Tradeoff</div>
@@ -506,7 +517,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
               </div>
               <div class="acc-section">
                 <div class="acc-label">Outcome</div>
-                <div class="acc-outcome"><strong>1st Place, inaugural Frog Tank.</strong> We beat 17 other teams across two rounds of judging, and presented the concept to senior leadership. The result recognized our research, MVP scoping, and team execution. Fidelity later approved an internal pilot, run by another team. I joined some of the pilot planning discussions.</div>
+                <div class="acc-outcome"><strong>1st Place, inaugural Frog Tank.</strong> We beat 17 other teams across two rounds of judging and presented the concept to senior leadership. Fidelity later approved and launched an internal pilot, run by another team. I joined some of the pilot planning discussions.</div>
               </div>
             </div>
           </div>
@@ -517,14 +528,25 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
     <!-- STROBE LIGHT FOR WATCH -->
     <div class="proj-card reveal d2">
       <div class="proj-img proj-mac" style="background:linear-gradient(135deg,#080c14,#0d1525);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;position:relative;">
-        <img src="assets/images/safety-strobe-icon.webp" alt="Safety Strobe app icon" width="132" height="132" loading="lazy" style="width:132px;height:132px;margin:-18px 0 -22px;">
+        <div class="studio-lineup">
+          <img src="assets/images/glance-dial-icon.webp" alt="Glance Dial watch face icon" width="56" height="56" loading="lazy" class="lineup-face">
+          <img src="assets/images/safety-strobe-icon.webp" alt="Safety Strobe app icon" width="132" height="132" loading="lazy" style="width:132px;height:132px;margin:-18px -12px -22px;">
+          <img src="assets/images/midnight-skies-icon.webp" alt="Midnight Skies watch face icon" width="56" height="56" loading="lazy" class="lineup-face">
+        </div>
         <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.55);font-family:'Jost',sans-serif;">MAC REAL <span style="color:#22D4F4;">STUDIOS</span></div>
         <div class="proj-badge">Product Lead &middot; Apr 2026 &ndash; Present</div>
       </div>
       <div class="proj-body">
         <div class="proj-sub">Wear OS + Android &middot; Mac Real Studios &middot; Live on Google Play</div>
         <div class="proj-title">Safety Strobe: Wear OS Light</div>
-        <p class="proj-desc">I shipped this Wear OS safety utility solo under my studio, Mac Real Studios, from spotting the gap to Google Play distribution. The app keeps night runners, walkers, and anyone out in low light visible without pulling out a phone. The studio also publishes two Wear OS watch faces, Glance Dial and Midnight Skies.</p>
+        <p class="proj-desc">I shipped this Wear OS safety utility solo under my studio, Mac Real Studios, from spotting the gap to Google Play distribution. The app keeps night runners, walkers, and anyone out in low light visible without pulling out a phone.</p>
+        <div class="studio-also">
+          <div class="studio-also-label">Also from the studio</div>
+          <ul class="studio-apps">
+            <li><a href="https://play.google.com/store/apps/details?id=com.macrealstudios.glancedial" target="_blank" rel="noopener noreferrer" class="studio-app"><img src="assets/images/glance-dial-icon.webp" alt="" width="28" height="28" loading="lazy"><span>Glance Dial<span class="studio-app-type">Watch face &middot; Google Play</span></span><svg width="11" height="11" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M4 10l6-6M5 4h5v5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.macrealstudios.midnightskieswatchface" target="_blank" rel="noopener noreferrer" class="studio-app"><img src="assets/images/midnight-skies-icon.webp" alt="" width="28" height="28" loading="lazy"><span>Midnight Skies<span class="studio-app-type">Watch face &middot; Google Play</span></span><svg width="11" height="11" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M4 10l6-6M5 4h5v5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+          </ul>
+        </div>
         <div class="proj-links">
           <a href="https://play.google.com/store/apps/details?id=com.mactaylor.strobelight" target="_blank" rel="noopener noreferrer" class="proj-link">Get on Google Play<svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></a>
           <a href="https://www.youtube.com/watch?v=touLcqtQQFA" target="_blank" rel="noopener noreferrer" class="proj-link">Watch Preview<svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></a>
@@ -539,7 +561,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
             <div class="proj-accordion-inner">
               <div class="acc-section">
                 <div class="acc-label">The Problem</div>
-                <p class="acc-text">I found the gap on a night run. I had no simple way to stay visible without stopping to pull out my phone. The Wear OS store had almost nothing built for the job. Night runners were choosing between workarounds and bulky accessories. The need was real, and the fix was simple.</p>
+                <p class="acc-text">I found the gap on a night run. I had no simple way to stay visible without stopping to pull out my phone. The Wear OS store had almost nothing built for the job. Night runners were choosing between workarounds and bulky accessories.</p>
               </div>
               <div class="acc-section">
                 <div class="acc-label">Key Product Decision</div>
@@ -547,7 +569,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
               </div>
               <div class="acc-section">
                 <div class="acc-label">Iteration After Launch</div>
-                <p class="acc-text">After launch, I expanded the app. I added <strong>three light modes</strong> (Strobe, Steady, and Breathing), four colors, a phone remote, and dual-device sync. Runners now light up the watch and phone together. I also added a Safety Tile, a flashlight complication, and one-handed controls across supported Wear OS models.</p>
+                <p class="acc-text">After launch, my own testing showed gaps in the first release, so I expanded the app. I added <strong>three light modes</strong> (Strobe, Steady, and Breathing), four colors, a phone remote, and dual-device sync. Runners now light up the watch and phone together. I also added a Safety Tile, a flashlight complication, and one-handed controls across supported Wear OS models.</p>
               </div>
               <div class="acc-section">
                 <div class="acc-label">Analytics &amp; Quality</div>
@@ -559,7 +581,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
               </div>
               <div class="acc-section">
                 <div class="acc-label">Outcome</div>
-                <div class="acc-outcome"><strong>Live on Google Play</strong>, shipped solo under Mac Real Studios from first idea through distribution. I manage updates, and user feedback and crash data set the priorities. More studio products follow the same playbook: find a real gap, build the simplest fix, ship, and let usage data set the next step.</div>
+                <div class="acc-outcome"><strong>Live on Google Play.</strong> I maintain the app, and user feedback and crash data set the priority for each update. The studio&#x2019;s other apps follow the same playbook: find a real gap, build the simplest fix, ship, and let usage data set the next step.</div>
               </div>
             </div>
           </div>
@@ -605,31 +627,31 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
     <div class="about-photo reveal">
       <div class="about-photo-inner">
         <img src="assets/images/about.webp" alt="Markquel Taylor" width="900" height="1332" loading="lazy" style="object-position:center 10%;">
-        <div class="about-photo-label">Product Lead &middot; FinTech &middot; Product Builder</div>
+        <div class="about-photo-label">Product Lead &middot; Fintech &middot; Product Operations</div>
       </div>
       <div class="about-photo-frame"></div>
     </div>
     <div>
       <div class="eyebrow reveal">02 &middot; Background &amp; Approach</div>
       <h2 class="about-h reveal d1">From supporting users<br>to <em>building for them.</em></h2>
-      <p class="about-p reveal d2">I learned user problems from the inside. At <strong>Fidelity Investments</strong> and <strong>Global Payments</strong>, users called me when something broke. I handled the escalations, logged the patterns in Salesforce, and sat in the meetings where we ranked which failures to push to the platform team first.</p>
+      <p class="about-p reveal d2">I learned user problems from the inside. At <strong>Fidelity Investments</strong> and <strong>Global Payments</strong>, users called me when something broke. I handled the escalations, documented the patterns in Salesforce and Jira, and worked with product and engineering teams on the fixes.</p>
       <p class="about-p reveal d2">My product thinking started in the support queue. I saw the same problems hit different users and kept asking why nobody had fixed them. Now I answer the question myself by building for the users I used to support.</p>
       <!-- How I Think — inline -->
       <div class="think-grid reveal d3">
         <div class="think-card">
-          <div class="think-title">Start With the Problem, Not the Feature</div>
+          <div class="think-title">Start With the User&#x2019;s Problem</div>
           <p class="think-desc">I spent years in the support queue before writing my first PRD. I learned <strong>where users get stuck</strong> by resolving 9,700+ cases myself.</p>
           <div class="think-tags"><span class="think-tag">Friction Mapping</span><span class="think-tag">User Research</span><span class="think-tag">Prioritization</span></div>
         </div>
         <div class="think-card">
           <div class="think-title">Cut Until Every Idea Is Defensible</div>
-          <p class="think-desc">At Fidelity&#x2019;s Frog Tank, we started with ten ideas for Finny &amp; Flo. I walked the team through <strong>which ideas solved the problem and which only sounded good</strong>. We cut to three and won first place.</p>
+          <p class="think-desc">For Safety Strobe&#x2019;s first release, I held back extra light modes, colors, and phone sync to protect <strong>one-tap activation</strong>. At Fidelity&#x2019;s Frog Tank, my team cut ten concepts to three and won first place.</p>
           <div class="think-tags"><span class="think-tag">MVP Scoping</span><span class="think-tag">Tradeoff Reasoning</span><span class="think-tag">Strategy</span></div>
         </div>
         <div class="think-card">
           <div class="think-title">Speak the Right Language in the Room</div>
-          <p class="think-desc">I passed the FINRA SIE, Series 7, and Series 63 exams. I write <strong>product requirements and user journey maps</strong> and use <strong>AI-augmented PM workflows</strong>. I work through details with engineers, then explain the same decision to stakeholders in plain terms.</p>
-          <div class="think-tags"><span class="think-tag">PRDs</span><span class="think-tag">Journey Mapping</span><span class="think-tag">Acceptance Criteria</span><span class="think-tag">AI-Augmented PM</span><span class="think-tag">Series 7 &amp; 63</span></div>
+          <p class="think-desc">I passed the FINRA SIE, Series 7, and Series 63 exams. I write <strong>product requirements and acceptance criteria</strong> and build with <strong>AI-assisted development tools</strong>. I work through details with engineers, then explain the same decision to stakeholders in plain terms.</p>
+          <div class="think-tags"><span class="think-tag">PRDs</span><span class="think-tag">Journey Mapping</span><span class="think-tag">Acceptance Criteria</span><span class="think-tag">AI-Assisted Development</span><span class="think-tag">Series 7 &amp; 63</span></div>
         </div>
       </div>
       <!-- Credentials -->
@@ -649,10 +671,11 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
         <div class="role-date">Apr 2026 &ndash; Present</div>
       </div>
       <ul class="role-bullets">
-        <li>Lead end-to-end product development for two launched applications, covering product discovery, requirements, feature prioritization, UX design, development, pricing, and release management.</li>
-        <li>Developed <strong>Trapper&#x2019;s Edge</strong>, a fintech SaaS platform combining trade planning, position sizing, behavioral safeguards, and performance analytics, with Free and Pro tiers.</li>
-        <li>Translated independent research and trading experience into product requirements, acceptance criteria, and feature specifications, using AI-assisted development tools.</li>
-        <li>Launched <strong>Safety Strobe: Wear OS Light</strong> on Google Play, managing the product lifecycle from concept through release.</li>
+        <li>Own product research, requirements, prioritization, development, launch, and iteration across two consumer applications.</li>
+        <li>Built and launched <strong>Trapper&#x2019;s Edge</strong>, an AI-powered trading-discipline SaaS platform with Free and Pro tiers focused on trading behavior, risk management, and pre-trade planning.</li>
+        <li>Translated independent research into feature specifications, acceptance criteria, and guided risk-scoring workflows.</li>
+        <li>Published <strong>Safety Strobe for Wear OS</strong> on Google Play, managing concept, development, release, and updates.</li>
+        <li>Used crash analytics to find failures on certain connected phone models, shipped a fix, and verified a <strong>0% crash rate</strong> on the affected devices.</li>
       </ul>
     </div>
     <div class="role-card reveal">
@@ -661,7 +684,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
         <div class="role-date">May 2022 &ndash; Mar 2026</div>
       </div>
       <ul class="role-bullets">
-        <li>Volunteered to lead a team to <strong>1st place out of 18 teams</strong> in Fidelity&#x2019;s innovation challenge with a gamified financial-literacy concept to help young people learn about money. Ran discovery, competitive analysis, and MVP scoping (10 concepts cut to 3), presented to senior leadership across two rounds.</li>
+        <li>Volunteered to lead a team to <strong>1st place out of 18 teams</strong> in Fidelity&#x2019;s innovation challenge with a gamified financial-literacy concept to help young people learn about money. Ran discovery, competitive analysis, and MVP scoping (10 concepts cut to 3), then presented to senior leadership across two rounds.</li>
         <li>Identified recurring customer pain points across <strong>trading, investment, and retirement platforms</strong>. Documented software defects, usability issues, and customer feedback in Salesforce and Jira to support product and engineering investigations.</li>
         <li>Executed complex options, margin, IPO, and equity transactions with <strong>100% trade accuracy</strong>, earning Fidelity&#x2019;s <strong>Trade Accuracy Award</strong>.</li>
         <li>Supported account servicing, retirement-plan education, wires, ACH transactions, and compliance-sensitive workflows.</li>
@@ -675,7 +698,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
       <ul class="role-bullets">
         <li>Resolved <strong>9,700+ technical support cases</strong> involving SaaS point-of-sale systems, maintaining a <strong>4-hour average resolution time against a 48-hour SLA</strong>.</li>
         <li>Documented recurring merchant issues, reproduction steps, and business impact in Jira, Freshdesk, and NetSuite.</li>
-        <li>Worked with product managers and engineers to prioritize escalations and recommend platform improvements.</li>
+        <li>Collaborated with product and engineering teams on escalations and fixes for recurring merchant issues.</li>
         <li>Handled <strong>39% of team support volume</strong> during an earlier reporting period and trained new specialists on complex troubleshooting.</li>
       </ul>
     </div>
@@ -697,14 +720,15 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
 <section class="cert-section" aria-labelledby="cert-label">
   <h2 class="cert-label reveal" id="cert-label">Education &amp; Certifications</h2>
   <ul class="cert-grid reveal d1">
-    <li class="cert-item"><span class="cert-item-year">Mar 2026</span><span class="cert-item-name">Google Business Intelligence Specialization</span><span class="cert-item-org">Coursera &middot; Google</span></li>
-    <li class="cert-item"><span class="cert-item-year">Mar 2026</span><span class="cert-item-name">Google AI Professional Specialization</span><span class="cert-item-org">Coursera &middot; Google</span></li>
-    <li class="cert-item"><span class="cert-item-year">Feb 2026</span><span class="cert-item-name">Google Prompting Essentials</span><span class="cert-item-org">Coursera &middot; Google</span></li>
-    <li class="cert-item"><span class="cert-item-year">Jan 2026</span><span class="cert-item-name">Jira Fundamentals</span><span class="cert-item-org">Atlassian</span></li>
+    <li class="cert-item"><span class="cert-item-year">Apr 2026</span><span class="cert-item-name">Google Foundations of Business Intelligence</span><span class="cert-item-org">Coursera &middot; Google</span></li>
+    <li class="cert-item"><span class="cert-item-year">Mar 2026</span><span class="cert-item-name">Google AI Professional Certificate</span><span class="cert-item-org">Coursera &middot; Google</span></li>
+    <li class="cert-item"><span class="cert-item-year">Mar 2026</span><span class="cert-item-name">Jira Fundamentals</span><span class="cert-item-org">Atlassian</span></li>
+    <li class="cert-item"><span class="cert-item-year">Feb 2026</span><span class="cert-item-name">Google Prompting Specialization</span><span class="cert-item-org">Coursera &middot; Google</span></li>
     <li class="cert-item"><span class="cert-item-year">Dec 2025</span><span class="cert-item-name">IBM Product Management Professional Certificate</span><span class="cert-item-org">Coursera &middot; IBM</span></li>
+    <li class="cert-item"><span class="cert-item-year">Nov 2025</span><span class="cert-item-name">Google Foundations of Project Management</span><span class="cert-item-org">Coursera &middot; Google</span></li>
     <li class="cert-item"><span class="cert-item-year">Nov 2025</span><span class="cert-item-name">AI for Work and Life</span><span class="cert-item-org">University of North Florida</span></li>
-    <li class="cert-item"><span class="cert-item-year">Sep 2022</span><span class="cert-item-name">SIE &middot; Series 7 &middot; Series 63</span><span class="cert-item-org">FINRA</span></li>
-    <li class="cert-item"><span class="cert-item-year">Oct 2018</span><span class="cert-item-name">Android Development Nanodegree</span><span class="cert-item-org">Udacity</span></li>
+    <li class="cert-item"><span class="cert-item-year">Sep 2022 &ndash; Jan 2023</span><span class="cert-item-name">SIE &middot; Series 7 &middot; Series 63</span><span class="cert-item-org">FINRA</span></li>
+    <li class="cert-item"><span class="cert-item-year">Oct 2018</span><span class="cert-item-name">Android Basics Nanodegree</span><span class="cert-item-org">Udacity</span></li>
   </ul>
 </section>
 
@@ -724,7 +748,7 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
       </div>
       <div class="contact-row reveal d4">
         <span class="cr-label">Targeting</span>
-        <span class="cr-val">Associate Product Manager &middot; Product Operations</span>
+        <span class="cr-val">Product Operations &middot; Associate Product Manager</span>
       </div>
       <div class="contact-row reveal d4">
         <span class="cr-label">Status</span>
@@ -734,8 +758,8 @@ footer p{font-size:11px;letter-spacing:1.5px;color:var(--gray-inv)}
   </div>
   <div class="contact-right reveal">
     <p class="cr-eyebrow">For hiring managers &amp; recruiters</p>
-    <p class="cr-headline">If you&#x2019;re building a product team, I bring nine years of user insight from fintech support and trading. I work with engineers to turn problems into shipped fixes. Let&#x2019;s talk.</p>
-    <p class="cr-note">Targeting Associate Product Manager and Product Operations roles at fintech and technology companies. Open to remote and hybrid.</p>
+    <p class="cr-headline">If you&#x2019;re building a product team, I bring nine years of user insight from fintech support and trading. I document what breaks, work with engineers on fixes, and ship my own products end to end. Let&#x2019;s talk.</p>
+    <p class="cr-note">Open to on-site roles in Jacksonville, plus hybrid and remote roles at fintech and technology companies.</p>
     <a href="/cdn-cgi/l/email-protection#2c4f4340404d4e5b455844414d4f6c4b414d4540024f4341" class="btn-white">Send a Message &rarr;</a>
   </div>
 </section>
